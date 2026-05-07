@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { font-family: Arial, sans-serif; background: #1a1a2e; color: #fff; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+      .card { background: #16213e; padding: 2rem; border-radius: 12px; width: 340px; text-align: center; }
+      h1 { font-size: 1.2rem; margin-bottom: 1.5rem; color: #aaa; }
+      .input-row { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+      input { flex: 1; padding: 0.6rem; font-size: 1rem; border: none; border-radius: 4px; }
+      button { padding: 0.6rem 1rem; background: #e94560; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+      #result { margin-top: 1rem; }
+      #result h2 { font-size: 2rem; margin: 0.5rem 0; }
+      #result p { color: #aaa; text-transform: capitalize; }
+      #error { color: #e94560; margin-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Weather App</h1>
+      <div class="input-row">
+        <input type="text" id="cityInput" placeholder="Enter city..." />
+        <button id="searchBtn">Go</button>
+      </div>
+      <div id="error"></div>
+      <div id="result"></div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
